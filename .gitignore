@@ -1,0 +1,25 @@
+# 忽略所有图片格式（数据集）
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tif
+*.gif
+# 忽略数据集文件夹（如果图片放在单独文件夹，比如data/，补充这行）
+data/
+dataset/
+images/
+# 可选：忽略其他不需要的文件（比如conda环境、缓存、日志）
+__pycache__/
+*.pyc
+*.pth  # 若不想传权重文件也可加这行
+*.log
+.conda/
+# 忽略压缩包
+*.zip
+*.rar
+*.7z
+# 忽略模型文件夹
+model/
+# 可选：忽略LICENSE（如果不想传的话，想传就不加这行）
+# LICENSE
